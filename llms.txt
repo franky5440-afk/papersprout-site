@@ -8,7 +8,7 @@
 - Platform: iPhone and iPad, iOS 18 / iPadOS 18 or later. Works on both iPhone and iPad. On iPhone Duo (iOS 27.1 or later) the card stands up as far as the phone is opened; on other iPhones and on iPad you slide your finger
 - iPad: same features; wide window shows editing on the left and the card on the right; no sync between devices
 - Data: stays on the device; no account; the app does not upload anything (purchases are handled by Apple)
-- Making a card: choose one photo; tap a subject to remove or restore it; two fingers (or the Size and Left and right sliders) to resize and move; choose a scene and one of its 3 color themes; best photos are face-on, eye-level, full or half body
+- Making a card: choose one photo; tap a subject to remove or restore it; two fingers (or the Size and Left and right sliders) to resize and move; enlarging a tall, narrow figure trims it from the bottom to a half-body shot, never the head or the sides; choose a scene and one of its 3 color themes; best photos are face-on, eye-level, full or half body
 - Greeting (optional): short line on the front sign and cover, up to 14 Chinese or 24 English characters; each scene has suggested lines that can be tapped and edited
 - Note and signature (optional): longer message on the base inside the card, up to 60 Chinese or 120 English characters on up to 4 lines, signature up to 12 characters; tap it on the open card to read it larger; included in the video ending and the printed base page
 - Viewing: slide up or down to open and close; tilt the iPhone or slide left or right to see the side of the layers

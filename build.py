@@ -152,7 +152,7 @@ EN["guide"] = """
 <ol>
 <li>On <strong>{my_cards}</strong>, tap <strong>{make}</strong> and choose a picture. The people or pets in it are cut out and stand in the card. Papersprout gets only the photo you pick. To use a different one later, tap <strong>{change_photo}</strong>.</li>
 <li>If several were found, all are included. Tap one to take it out, and tap again to put it back. At least one stays.</li>
-<li>Use two fingers on the card to change the size of the cut-out and move it left or right. You can also use the <strong>{size}</strong> and <strong>{left_right}</strong> sliders under <strong>{tab_photo}</strong>.</li>
+<li>Use two fingers on the card to change the size of the cut-out and move it left or right. You can also use the <strong>{size}</strong> and <strong>{left_right}</strong> sliders under <strong>{tab_photo}</strong>. If you keep enlarging a tall, narrow figure, the lower part is trimmed so the face gets bigger. Heads and the people at the sides are never cut off. In a wide group photo everyone stays smaller, because the card is only so wide.</li>
 </ol>
 <p>Photos that stand up best are face-on, taken at eye level, and show the full or upper body. The <strong>?</strong> button (<strong>{photo_tips}</strong>) shows examples. If nobody is found, you can tap <strong>{other_photo}</strong> or <strong>{use_whole}</strong>, which puts your whole picture in the card inside a rounded arch.</p>
 <h3>Scene and colors</h3>
@@ -257,7 +257,7 @@ ZH["guide"] = """
 <ol>
 <li>在<strong>{my_cards}</strong>按<strong>{make}</strong>，挑一張圖。裡面的人或寵物會剪下來，站進卡片裡。立立卡只拿得到你挑的那一張。之後想換，按<strong>{change_photo}</strong>。</li>
 <li>如果找到好幾個，會全部放進去。點一下可以拿掉，再點一下加回來。至少要留一個。</li>
-<li>在卡片上用兩隻手指調整大小和左右位置，也可以用<strong>{tab_photo}</strong>裡的<strong>{size}</strong>、<strong>{left_right}</strong>拉桿調。</li>
+<li>在卡片上用兩隻手指調整大小和左右位置，也可以用<strong>{tab_photo}</strong>裡的<strong>{size}</strong>、<strong>{left_right}</strong>拉桿調。瘦高的人繼續放大，會從下面裁成半身，臉就會變大；頭頂和左右兩邊的人都不會被切掉。一排很多人的合照，因為卡片寬度有限，每個人會比較小。</li>
 </ol>
 <p>正面、平視、全身或半身的照片，站起來最好看。<strong>？</strong>按鈕（<strong>{photo_tips}</strong>）有示意圖。如果找不到人，可以按<strong>{other_photo}</strong>，或按<strong>{use_whole}</strong>，整張照片會剪成圓角拱形放進卡片。</p>
 <h3>場景和配色</h3>
@@ -508,7 +508,7 @@ LLMS = """# Papersprout: Stand-Up Cards（立立卡：照片變立體卡片）
 - Platform: iPhone and iPad, iOS 18 / iPadOS 18 or later. Works on both iPhone and iPad. On iPhone Duo (iOS 27.1 or later) the card stands up as far as the phone is opened; on other iPhones and on iPad you slide your finger
 - iPad: same features; wide window shows editing on the left and the card on the right; no sync between devices
 - Data: stays on the device; no account; the app does not upload anything (purchases are handled by Apple)
-- Making a card: choose one photo; tap a subject to remove or restore it; two fingers (or the Size and Left and right sliders) to resize and move; choose a scene and one of its 3 color themes; best photos are face-on, eye-level, full or half body
+- Making a card: choose one photo; tap a subject to remove or restore it; two fingers (or the Size and Left and right sliders) to resize and move; enlarging a tall, narrow figure trims it from the bottom to a half-body shot, never the head or the sides; choose a scene and one of its 3 color themes; best photos are face-on, eye-level, full or half body
 - Greeting (optional): short line on the front sign and cover, up to 14 Chinese or 24 English characters; each scene has suggested lines that can be tapped and edited
 - Note and signature (optional): longer message on the base inside the card, up to 60 Chinese or 120 English characters on up to 4 lines, signature up to 12 characters; tap it on the open card to read it larger; included in the video ending and the printed base page
 - Viewing: slide up or down to open and close; tilt the iPhone or slide left or right to see the side of the layers
