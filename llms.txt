@@ -1,0 +1,31 @@
+# Papersprout: Stand-Up Cards（立立卡：照片變立體卡片）
+
+> Papersprout is an iPhone and iPad app that turns a photo into a stand-up (3D) greeting card. The person or pet in the user's own photo is cut out on the device and stands up when the card opens, between layered paper scenery (12 scenes, 3 color themes each). Cards can be sent as a short video or picture, or printed, cut and glued into a real paper card. Free download, 7-day free trial, then a one-time US$2.99 unlock. No subscription, no ads, no account and no data collection. Interface languages: English and Traditional Chinese.
+
+- App Store: Coming soon
+- Pricing: Free download, 7-day free trial, then one-time US$2.99 unlock
+- Last updated: 2027-01-01, version 1.0
+- Platform: iPhone and iPad, iOS 18 / iPadOS 18 or later. Works on both iPhone and iPad. On iPhone Duo (iOS 27.1 or later) the card stands up as far as the phone is opened; on other iPhones and on iPad you slide your finger
+- iPad: same features; wide window shows editing on the left and the card on the right; no sync between devices
+- Data: stays on the device; no account; the app does not upload anything (purchases are handled by Apple)
+- Making a card: choose one photo; tap a subject to remove or restore it; two fingers (or the Size and Left and right sliders) to resize and move; choose a scene and one of its 3 color themes; best photos are face-on, eye-level, full or half body
+- Greeting (optional): short line on the front sign and cover, up to 14 Chinese or 24 English characters; each scene has suggested lines that can be tapped and edited
+- Note and signature (optional): longer message on the base inside the card, up to 60 Chinese or 120 English characters on up to 4 lines, signature up to 12 characters; tap it on the open card to read it larger; included in the video ending and the printed base page
+- Viewing: slide up or down to open and close; tilt the iPhone or slide left or right to see the side of the layers
+- No person found: choose another photo, or put the whole photo in the card inside a rounded arch
+- Scenes: Lunar New Year (過年), Birthday (生日), Everyday (平常日), Valentine's Day (情人節), Thank You (謝謝你), New Baby (新生兒), Wedding (婚禮), Pets (毛小孩), Winter (冬天與聖誕), Graduation (畢業), Travel (出遊), Cheer Up (加油打氣)
+- Sharing: about 6 second vertical 9:16 (1080x1920) video with sound (a few seconds longer when the card has a note), or 1080x1350 picture, through the system share sheet to messaging or social apps, or saved to Photos first; the recipient gets a video or picture, does not need the app and cannot open or close the card; no watermark
+- Printing: two A4 or Letter pages, print at 100%, paper of about 200 gsm; cut solid lines, fold dashed lines, glue grey areas to the box with the same label; glue one end of each support strip first (A1 A2 B C1 C2; 1 = left, 2 = right; C1 and C2 have boxes on the front of layer 1, lower left and right corners; strip B, which holds the cut-out, attaches either to the base card or to the front of layer 1, so follow the box labelled B), then layers 1, 2, 3, gluing the other strip ends to A to 1, B to 2, C to 3
+- After the trial: making and editing cards is locked; existing cards can still be viewed, opened, shared and printed; a card being made when the trial ends can be finished (scene, colors, words, size and position), but its photo cannot be changed, except choosing the first photo if it has none; nothing is charged automatically
+- Restore purchases: Settings > Restore Purchases (also on the trial screen)
+- Not supported: AR (the card is not placed in the camera view), accounts, cloud storage or sync, social features, subscriptions, ads, photo filters or retouching, reminders, generating images or greetings
+
+## Docs
+- [User guide](https://franky5440-afk.github.io/papersprout-site/guide/)
+- [Support](https://franky5440-afk.github.io/papersprout-site/support/)
+- [Privacy policy](https://franky5440-afk.github.io/papersprout-site/privacy/)
+
+## 中文
+- [使用說明](https://franky5440-afk.github.io/papersprout-site/zh/guide/)
+- [支援](https://franky5440-afk.github.io/papersprout-site/zh/support/)
+- [隱私權政策](https://franky5440-afk.github.io/papersprout-site/zh/privacy/)
